@@ -4693,3 +4693,110 @@ java.util.concurrent.TimeoutException
 
 !ENTRY org.eclipse.lsp4e 4 0 2026-05-20 03:27:27.997
 !MESSAGE 	... 10 common frames omitted
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-05-20 04:17:36.627
+!MESSAGE Timed out after waiting for 300ms for semantic tokens from Language Servers
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1981)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2116)
+	at org.eclipse.lsp4e.jdt.LSJavaSemanticTokensProvider.computeSemanticTokens(LSJavaSemanticTokensProvider.java:68)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.getContributedSemanticTokens(SemanticHighlightingReconciler.java:423)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:470)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.reconciled(CompilationUnitEditor.java:1674)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconciled(JavaReconcilingStrategy.java:228)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconciled(JavaCompositeReconcilingStrategy.java:171)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconcile(JavaCompositeReconcilingStrategy.java:115)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.process(MonoReconciler.java:77)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundWorker.run(AbstractReconciler.java:201)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:17:36.648
+!MESSAGE 04:17:36.389 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:17:36.771
+!MESSAGE 04:17:36.771 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:17:36.774
+!MESSAGE 04:17:36.772 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:17:36.775
+!MESSAGE 04:17:36.772 [pool-3-thread-10] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:17:40.828
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:17:40.829
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:17:40.832
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:17:40.833
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:17:41.281
+!MESSAGE 04:17:36.801 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:17:41.300
+!MESSAGE 04:17:41.298 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/target/classes/META-INF/maven/com.utsav/tracker/pom.properties, file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/target/classes/application.properties]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:17:42.187
+!MESSAGE 04:17:42.186 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - additional reconciling with complete index triggered for: [C:\Users\prana\OneDrive\Desktop\javascript\ustav-tracker\utsavtracker\src\main\java\com\controller\PaymentController.java, C:\Users\prana\OneDrive\Desktop\javascript\ustav-tracker\utsavtracker\src\main\java\com\controller\DonorController.java, C:\Users\prana\OneDrive\Desktop\javascript\ustav-tracker\utsavtracker\src\main\java\com\controller\ExpenseController.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:18:30.454
+!MESSAGE 04:18:30.453 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/render.yaml
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:18:30.880
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:18:30.881
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:18:30.882
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:18:30.882
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:18:30.908
+!MESSAGE 04:18:30.907 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/target/classes/META-INF/maven/com.utsav/tracker/pom.properties, file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/target/classes/application.properties]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:18:30.908
+!MESSAGE 04:18:30.908 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/target/classes/META-INF/maven/com.utsav/tracker/pom.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:18:30.909
+!MESSAGE 04:18:30.908 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:18:31.429
+!MESSAGE 04:18:31.429 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:19:17.818
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:19:17.818
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:19:17.818
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:19:17.819
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:19:18.225
+!MESSAGE 04:19:18.224 [pool-5-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-20 04:19:18.230
+!MESSAGE 04:19:18.228 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/prana/OneDrive/Desktop/javascript/ustav-tracker/utsavtracker/src/main/java/com/utsav/tracker/UtsavtrackerApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:24:56.340
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:24:56.340
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:24:56.343
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-20 04:24:56.344
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
